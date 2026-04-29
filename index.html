@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CPIT-455 Software Engineering II Portfolio - HIMMA Curriculum">
+    <title>Portfolio | Basil Bawazir — CPIT-455</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --secondary: #64748b;
+            --dark: #1e293b;
+            --light: #f8fafc;
+            --accent: #f59e0b;
+            --success: #10b981;
+            --danger: #ef4444;
+            --warning-bg: #fffbeb;
+            --warning-border: #fcd34d;
+            --warning-text: #92400e;
+            --instructor-bg: #fef3c7;
+            --instructor-border: #fbbf24;
+            --instructor-text: #92400e;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: var(--light);
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, var(--dark) 0%, #334155 100%);
+            color: white;
+            padding: 50px 30px;
+            text-align: center;
+            border-radius: 12px;
+            margin: 30px 0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            color: white;
+        }
+
+        header .subtitle {
+            font-size: 1.1em;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+
+        header .tagline {
+            background: var(--accent);
+            color: var(--dark);
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-weight: bold;
+            font-size: 0.9em;
+            margin-bottom: 25px;
+        }
+
+        nav {
+            margin-top: 25px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        nav a:hover {
+            background: rgba(255,255,255,0.1);
+            border-color: var(--accent);
+        }
+
+        /* Section Styles */
+        section {
+            background: white;
+            padding: 40px;
+            margin: 30px 0;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        section h2 {
+            color: var(--dark);
+            font-size: 2em;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid var(--primary);
+            display: inline-block;
+        }
+
+        section h3 {
+            color: var(--dark);
+            font-size: 1.4em;
+            margin: 25px 0 15px 0;
+        }
+
+        section h4 {
+            color: var(--secondary);
+            font-size: 1.1em;
+            margin: 15px 0 10px 0;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        ul {
+            margin-left: 25px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* Grid Layout */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin: 25px 0;
+        }
+
+        /* Card Styles */
+        .card {
+            border: 1px solid #e2e8f0;
+            padding: 25px;
+            border-radius: 8px;
+            background: #fafafa;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .card h4 {
+            color: var(--primary);
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        /* Badge Styles */
+        .badge {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 600;
+            margin-right: 8px;
+            margin-bottom: 8px;
+        }
+
+        .badge.accent {
+            background: var(--accent);
+            color: var(--dark);
+        }
+
+        .badge.success {
+            background: var(--success);
+        }
+
+        /* Photo Section */
+        .photo-section {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .photo-section img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 5px solid var(--primary);
+            object-fit: cover;
+            background: #e2e8f0;
+        }
+
+        .photo-section .photo-placeholder {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 5px dashed var(--secondary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px auto;
+            color: var(--secondary);
+            font-weight: 600;
+            background: #f1f5f9;
+        }
+
+        /* Stats Bar */
+        .stats-bar {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 25px 0;
+        }
+
+        .stat-item {
+            background: var(--dark);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.95em;
+        }
+
+        .stat-item span {
+            color: var(--accent);
+            font-size: 1.2em;
+            margin-right: 5px;
+        }
+
+        /* Evidence Cards */
+        .evidence-card {
+            border-left: 5px solid var(--primary);
+            background: #f8fafc;
+            margin-bottom: 25px;
+        }
+
+        .evidence-card h3 {
+            margin-top: 0;
+            color: var(--primary);
+        }
+
+        .evidence-card .week-badge {
+            background: var(--primary);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 4px;
+            font-size: 0.85em;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        .evidence-card .topic {
+            color: var(--secondary);
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+
+        .evidence-card .evidence-box {
+            background: white;
+            border: 1px solid #e2e8f0;
+            padding: 20px;
+            border-radius: 6px;
+            margin: 15px 0;
+        }
+
+        /* Instructor Only Section */
+        .instructor-only {
+            background: var(--instructor-bg);
+            border: 2px solid var(--instructor-border);
+            color: var(--instructor-text);
+            padding: 15px;
+            border-radius: 6px;
+            margin-top: 15px;
+            font-size: 0.9em;
+            display: none; /* Students should keep this hidden */
+        }
+
+        .instructor-only strong {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        /* Warning Box */
+        .warning-box {
+            background: var(--warning-bg);
+            border: 2px dashed var(--warning-border);
+            color: var(--warning-text);
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .warning-box strong {
+            display: block;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        /* Button Styles */
+        .btn {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: background 0.3s ease;
+            margin: 5px;
+        }
+
+        .btn:hover {
+            background: var(--primary-dark);
+        }
+
+        .btn.accent {
+            background: var(--accent);
+            color: var(--dark);
+        }
+
+        .btn.accent:hover {
+            background: #d97706;
+        }
+
+        .btn.success {
+            background: var(--success);
+        }
+
+        .btn.success:hover {
+            background: #059669;
+        }
+
+        /* Project Section Specific */
+        .project-metrics {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 25px 0;
+        }
+
+        .metric-card {
+            background: white;
+            border: 1px solid #e2e8f0;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .metric-card .icon {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .metric-card h4 {
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+
+        .metric-card p {
+            font-size: 0.9em;
+            color: var(--secondary);
+            margin: 0;
+        }
+
+        /* Reflection Section */
+        .reflection-card {
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+            border-left: 5px solid var(--accent);
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .reflection-card h4 {
+            color: var(--dark);
+            margin-bottom: 15px;
+        }
+
+        .reflection-card blockquote {
+            background: white;
+            padding: 20px;
+            border-radius: 6px;
+            border-left: 3px solid var(--accent);
+            font-style: italic;
+            color: var(--secondary);
+        }
+
+        /* Contact Section */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 25px 0;
+        }
+
+        .contact-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 15px 20px;
+            background: var(--dark);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: transform 0.2s ease;
+        }
+
+        .contact-btn:hover {
+            transform: translateY(-2px);
+            background: #334155;
+        }
+
+        .contact-btn.linkedin { background: #0077b5; }
+        .contact-btn.github { background: #333; }
+        .contact-btn.email { background: var(--primary); }
+        .contact-btn.cv { background: var(--success); }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--secondary);
+            border-top: 1px solid #e2e8f0;
+            margin-top: 50px;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+        footer .himma-badge {
+            display: inline-block;
+            background: var(--dark);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+
+        /* Placeholder Text */
+        .placeholder {
+            color: #94a3b8;
+            font-style: italic;
+            background: #f1f5f9;
+            padding: 3px 8px;
+            border-radius: 3px;
+        }
+
+        /* Privacy Notice */
+        .privacy-notice {
+            background: #fef3c7;
+            border: 1px solid #fbbf24;
+            color: #92400e;
+            padding: 15px;
+            border-radius: 6px;
+            font-size: 0.9em;
+            margin: 20px 0;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8em;
+            }
+
+            section {
+                padding: 25px 20px;
+            }
+
+            nav {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            nav a {
+                width: 100%;
+                text-align: center;
+                max-width: 300px;
+            }
+
+            .stats-bar {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            body {
+                background: white;
+                max-width: 100%;
+            }
+
+            section {
+                box-shadow: none;
+                border: 1px solid #ddd;
+                page-break-inside: avoid;
+            }
+
+            nav, .btn, .contact-btn {
+                display: none;
+            }
+
+            .instructor-only {
+                display: block !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ============================================ -->
+    <!-- HEADER SECTION -->
+    <!-- ============================================ -->
+    <header>
+        <!-- ⚠️ EDIT: Replace with your full name -->
+        <h1>Portfolio | Basil Bawazir</h1>
+        
+        <p class="subtitle">CPIT-455 Software Engineering II · HIMMA Curriculum</p>
+        
+        <div class="tagline">🔷 BUILD YOUR PROOF</div>
+        
+        <nav>
+            <a href="#about">👤 About</a>
+            <a href="#evidence">📂 Evidence</a>
+            <a href="#project">🚀 Project</a>
+            <a href="#reflection">🧠 Reflection</a>
+            <a href="#contact">🤝 Contact</a>
+        </nav>
+    </header>
+
+    <!-- ============================================ -->
+    <!-- SECTION 01: ABOUT ME -->
+    <!-- ============================================ -->
+    <section id="about">
+        <h2>👤 About Me</h2>
+        
+        <div class="grid">
+            <div>
+                <!-- ⚠️ EDIT: Write your personal bio here -->
+                <p>I am a Computer Science student at <strong>King Abdulaziz University</strong>, currently enrolled in <strong>CPIT-455 Software Engineering II</strong> under the HIMMA curriculum — a program that moves beyond passive content toward active proof.</p>
+                
+                <p>My goal is to become not just a programmer, but an engineer who understands dependability, safety, reliability, and the human responsibility that comes with building systems others trust.</p>
+                
+                <p>This portfolio represents every week of effort — small proofs that compound into professional-grade evidence of real engineering thinking.</p>
+                
+                <div class="stats-bar">
+                    <div class="stat-item"><span>16</span> Weeks</div>
+                    <div class="stat-item"><span>V2</span> Iteration</div>
+                    <div class="stat-item"><span>3</span> Lectures/Week</div>
+                    <div class="stat-item"><span>1</span> Project</div>
+                </div>
+
+                <h3>🎓 Academic Information</h3>
+                <ul>
+                    <!-- ⚠️ EDIT: Fill in your academic details -->
+                    <li><strong>University:</strong> King Abdulaziz University</li>
+                    <li><strong>Major:</strong> Information Technology</li>
+                    <li><strong>Year:</strong> 2026 — Semester 2</li>
+                    <li><strong>Course:</strong> CPIT-455 Software Engineering II</li>
+                    <li><strong>Domain Focus:</strong> Dependable Systems &amp; Safety-Critical Design</li>
+                </ul>
+            </div>
+
+            <div class="photo-section">
+                <!-- ⚠️ EDIT: Replace src with your photo file path (e.g., "photo.jpg") -->
+                <!-- ⚠️ IMPORTANT: Place your photo in the same folder as this HTML file -->
+                <div class="photo-placeholder">
+                    <img src="assets\images\Basil.JPEG" alt="Student Photo">
+                </div>
+                <!-- Uncomment below and add your photo path -->
+                
+                
+                <h3>🛠 Technical Skills</h3>
+                <!-- ⚠️ EDIT: List your actual skills -->
+                <div>
+                    <span class="badge">IT support and operations</span>
+                    <span class="badge">Troubleshooting end‑user issues</span>
+                    <span class="badge">Basic systems administration</span>
+                    <span class="badge">Working within limited administrative permissions</span>
+                    <span class="badge">Microsoft 365 Admin Center navigation</span>
+                    <span class="badge">User and license management</span>
+                    <span class="badge">Understanding security alerts and incidents</span>
+                    <span class="badge">JavaFamiliarity with Intune interface and terminology</span>
+                    <span class="badge">Actively learning cloud fundamentals</span>
+                    <span class="badge">System Design</span>
+                    <span class="badge">Data Analsis</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SECTION 02: WEEKLY EVIDENCE -->
+    <!-- ============================================ -->
+    <section id="evidence">
+        <h2>📂 Weekly Evidence</h2>
+        
+        <p><em>Evidence = Clear Thinking, not perfection. Each week I produce a small proof of learning — a focused answer, a diagram, a test case, or a self-reflection. This is the record.</em></p>
+
+        <div class="privacy-notice">
+            <strong>📌 Privacy Notice:</strong> Do not include sensitive personal information (ID numbers, home addresses, phone numbers) in your evidence. Use your university email for contact.
+        </div>
+
+        <!-- WEEK 01-02 -->
+        <div class="card evidence-card">
+            <span class="week-badge">WEEK 01–02</span>
+            <h3>CLASS 00 · The HIMMA System</h3>
+            <p class="topic"><strong>Topics:</strong> Evidence, Portfolio, Iteration, H-Stack Mindset</p>
+            
+            <div class="evidence-box">
+                <h4>My Evidence (V2):</h4>
+                <!-- ⚠️ EDIT: Describe your specific evidence for this week -->
+                <p>I created my CPIT-455 portfolio folder structure and prepared my first evidence using my project, Smart Building Safety & Emergency Lighting System at KAU. In this task, I explained that software engineering should be proven through evidence, not only remembered for grades. My reflection showed that I am shifting from passive study to evidence-first learning, and I prepared a question for next week about how dependability attributes differ inside one system.</p>
+            </div>
+
+            <!-- ⚠️ DO NOT EDIT: Instructor grading section (keep hidden) -->
+            <div class="instructor-only">
+                <strong>📝 Instructor Score:</strong> [Leave Blank — For Instructor Use Only]
+                <br><strong>Feedback:</strong> _________________________________
+            </div>
+        </div>
+
+        <!-- WEEK 03-04 -->
+        <div class="card evidence-card">
+            <span class="week-badge">WEEK 03–04</span>
+            <h3>CLASS 01 · Domain Spine: Dependability</h3>
+            <p class="topic"><strong>Topics:</strong> 5 Attributes (Availability, Reliability, Safety, Security, Resilience), Sources of Failure</p>
+            
+            <div class="evidence-box">
+                <h4>My Evidence (V2):</h4>
+                <!-- ⚠️ EDIT: Describe your specific evidence -->
+                <p>I analyzed my Smart Building Safety & Emergency Lighting System at KAU as a dependable socio-technical system. In this task, I identified the key dependability attributes of availability, reliability, safety, security, and resilience. I also examined hardware, software, and operational failure sources, then proposed a strategy based on prevention, verification and validation, and fault tolerance to increase user trust in the system.</p>
+            </div>
+
+            <div class="instructor-only">
+                <strong>📝 Instructor Score:</strong> [Leave Blank — For Instructor Use Only]
+            </div>
+        </div>
+
+        <!-- WEEK 05-06 -->
+        <div class="card evidence-card">
+            <span class="week-badge">WEEK 05–06</span>
+            <h3>CLASS 02 · Reliability Engineering</h3>
+            <p class="topic"><strong>Topics:</strong> Fault → Error → Failure, POFOD, ROCOF, AVAIL Metrics, 8 Commandments</p>
+            
+            <div class="evidence-box">
+                <h4>My Evidence (V2):</h4>
+                <!-- ⚠️ EDIT: Describe your specific evidence -->
+                <p>"I analyzed my Smart Building Safety & Emergency Lighting System at KAU from a reliability engineering perspective. I explained that reliability is different from availability because the system must not only be operational, but must also perform correctly when an emergency occurs. Since the system is safety-critical and used on intermittent demand, I selected POFOD as the most suitable metric. I also described the fault-error-failure chain and proposed redundancy with battery backup, input validation, exception handling, and timeouts as practical strategies to improve trust and reduce failure risk.</p>
+            
+            <img src="assets\images\week-05\reliability-fault-error-failure.png"
+                        alt="Fault Error Failure Chain Diagram"
+                        style="display:block; max-width:33%; margin:15px auto 0;">
+            </div>
+            <div class="instructor-only">
+                <strong>📝 Instructor Score:</strong> [Leave Blank — For Instructor Use Only]
+                <br><strong>Homework Due:</strong> Week 7
+            </div>
+        </div>
+
+        <!-- WEEK 07-08 -->
+        <div class="card evidence-card">
+            <span class="week-badge">WEEK 07–08</span>
+            <h3>CLASS 03 · Safety Engineering</h3>
+            <p class="topic"><strong>Topics:</strong> Hazard → Accident → Damage, ALARP Triangle, Fault Tree Analysis, Safety Case</p>
+            
+            <div class="evidence-box">
+                <h4>My Evidence (V2):</h4>
+                <!-- ⚠️ EDIT: Describe your specific evidence -->
+                <p>I evaluated the safety of my Smart Building Safety & Emergency Lighting System at KAU by separating safety from reliability, identifying the hazard–accident–damage chain, applying ALARP thinking, and writing safety requirements in shall-not form. I also built a fault tree for unsafe evacuation support failure and explained how design, monitoring, and evidence should prevent silent harm in a critical system.</p>
+            <img src="assets\images\week-07\fault-tree.png"
+     alt="Fault Tree Analysis Diagram"
+     style="max-width:100%; margin-top:15px;">
+            </div>
+
+            <div class="instructor-only">
+                <strong>📝 Instructor Score:</strong> [Leave Blank — For Instructor Use Only]
+                <br><strong>Midterm Exam 1:</strong> Week 8 (30%)
+            </div>
+        </div>
+
+        <!-- WEEK 09-10 -->
+        <div class="card evidence-card">
+            <span class="week-badge">WEEK 09–10</span>
+            <h3>GROUP PHASE · Security & Resilience + Software Reuse</h3>
+            <p class="topic"><strong>Topics:</strong> Security Engineering, Resilience Patterns, Software Reuse, Component Composition</p>
+            
+            <div class="evidence-box">
+                <h4>My Evidence (V2):</h4>
+                <!-- ⚠️ EDIT: Describe your group contribution -->
+                <p>I developed a combined security, resilience, and reuse perspective for my project. I used the CIA triad, misuse cases, defense in depth, and a security assurance argument to protect controllers, logs, and configuration. I then expanded the design toward resilience using recognition and resistance strategies, Swiss Cheese defensive layers, and human-in-the-loop intervention. Finally, I defined a reuse strategy that aggressively reuses infrastructure and frameworks while keeping safety-critical control logic under strict validation to avoid context-mismatch risk.</p>
+            </div>
+
+            <div class="instructor-only">
+                <strong>📝 Instructor Score:</strong> [Leave Blank — For Instructor Use Only]
+            </div>
+        </div>
+
+        <!-- WEEK 11-12 -->
+        <div class="card evidence-card">
+            <span class="week-badge">WEEK 11–12</span>
+            <h3>GROUP PHASE · Distributed & Component-Based Engineering</h3>
+            <p class="topic"><strong>Topics:</strong> Distributed Systems (Ch.17), Component-Based SE (Ch.16), Architecture Design</p>
+            
+            <div class="evidence-box">
+                <h4>My Evidence (V2):</h4>
+                <!-- ⚠️ EDIT: Describe your architecture work -->
+                <p>I designed the system as a hybrid distributed architecture that combines local building controllers with centralized monitoring and records. I also broke the system into reusable components such as sensing, event evaluation, alarm control, lighting control, battery monitoring, configuration, and logging. My architecture work explained interfaces, middleware, failover, security-in-transit, and why component-based composition improves maintainability and future growth.</p>
+            <img src="assets\images\week-11\distributed-component-architecture.png"
+     alt="Distributed Component Architecture Diagram"
+     style="max-width:100%; margin-top:15px;">
+            </div>
+
+            <div class="instructor-only">
+                <strong>📝 Instructor Score:</strong> [Leave Blank — For Instructor Use Only]
+            </div>
+        </div>
+
+        <!-- WEEK 13-14 -->
+        <div class="card evidence-card">
+            <span class="week-badge">WEEK 13–14</span>
+            <h3>GROUP PHASE · Systems of Systems + Code Coverage</h3>
+            <p class="topic"><strong>Topics:</strong> Systems of Systems (Ch.20), Testing Strategies, Coverage Metrics</p>
+            
+            <div class="evidence-box">
+                <h4>My Evidence (V2):</h4>
+                <!-- ⚠️ EDIT: Describe your testing work -->
+                <p>I connected my architectural decisions into a larger maintainability strategy using multi-tier separation, middleware, and localized control. I explained how the Presentation, Application, and Data tiers should interact, how middleware bridges distributed services, and how one-tier failure should trigger degraded-but-safe behavior instead of silent collapse. This evidence showed how architecture isolation supports validation, controlled recovery, and future evolution toward service-based systems.</p>
+            <img src="assets\images\week-13\multi-tier-architecture.png"
+     alt="Multi-Tier Architecture Diagram"
+     style="display:block; max-width:33%; margin:15px auto 0;">
+            </div>
+
+            <div class="instructor-only">
+                <strong>📝 Instructor Score:</strong> [Leave Blank — For Instructor Use Only]
+                <br><strong>Group Project Due:</strong> Week 15 (20%)
+                <br><strong>Lab Work Grade:</strong> Week 15 (10%)
+            </div>
+        </div>
+
+        <!-- WEEK 15-16 -->
+        <div class="card evidence-card">
+            <span class="week-badge">WEEK 15–16</span>
+            <h3>FINAL HARVEST · The Final Proof</h3>
+            <p class="topic"><strong>Topics:</strong> Final Integration, Portfolio Compilation, Presentation</p>
+            
+            <div class="evidence-box">
+                <h4>My Evidence:</h4>
+                <!-- ⚠️ EDIT: Final reflection -->
+                <p>The most important thing I learned is that software engineering is not only about making systems work; it is about making claims that can be justified with evidence. Across dependability, reliability, safety, security, resilience, reuse, component-based design, distributed architecture, and multi-tier thinking, I learned to connect engineering decisions to risk, trust, and maintainability. My final proof is not one file — it is the complete chain of weekly evidence.</p>
+            </div>
+
+            <div class="instructor-only">
+                <strong>📝 Instructor Score:</strong> [Leave Blank — For Instructor Use Only]
+                <br><strong>Final Exam:</strong> Week 16 (30%)
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SECTION 03: THE PROJECT -->
+    <!-- ============================================ -->
+    <section id="project">
+        <h2>🚀 The Capstone Project</h2>
+
+        <div class="warning-box">
+            <strong>⚠️ IMPORTANT WARNING:</strong>
+            The project example below (ESAAF - Emergency Response System) is a SAMPLE ONLY. 
+            You MUST replace ALL content with your actual group project details. 
+            Do not submit this example as your own work.
+        </div>
+
+        <!-- ⚠️ EDIT: Replace with your actual project information -->
+        <div style="background: #f0f9ff; border: 2px solid #0ea5e9; padding: 25px; border-radius: 8px; margin: 20px 0;">
+            <h3 style="margin-top: 0; color: #0369a1;">Smart Building Safety & Emergency Lighting System at KAU</h3>
+            <p><strong>Domain:</strong> Safety-Critical Smart Building / Emergency Response Support</p>
+            <p><strong>Team Size:</strong> 1 Portfolio Case Study</p>
+            
+            <p>The system supports students, staff, visitors, and facility teams during emergency conditions such as fire, smoke, or power failure. It combines sensing, alarm activation, emergency lighting, control logic, monitoring, configuration, and records. Dependability matters because the system must be trusted at the exact moment of need, and every design choice should be justified using evidence about availability, reliability, safety, security, resilience, reuse, architecture, and failure handling.</p>
+        </div>
+
+        <h3>📊 Dependability Metrics</h3>
+        <div class="project-metrics">
+            <div class="metric-card">
+                <div class="icon">⏱</div>
+                <h4>Availability</h4>
+                <!-- ⚠️ EDIT: Your project's availability requirements -->
+                <p>Continuous readiness of alarms and emergency lighting, supported by backup power and degraded-mode operation.</p>
+            </div>
+            <div class="metric-card">
+                <div class="icon">🛡</div>
+                <h4>Reliability</h4>
+                <!-- ⚠️ EDIT: Your project's reliability metrics -->
+                <p>Primary metric: POFOD, because the system is safety-critical and used mainly on intermittent emergency demand.</p>
+            </div>
+            <div class="metric-card">
+                <div class="icon">⚕</div>
+                <h4>Safety</h4>
+                <!-- ⚠️ EDIT: Your project's safety analysis -->
+                <p>Hazard analysis, fault tree reasoning, and ALARP-based risk reduction for unsafe evacuation scenarios.</p>
+            </div>
+            <div class="metric-card">
+                <div class="icon">🔒</div>
+                <h4>Security</h4>
+                <!-- ⚠️ EDIT: Your project's security measures -->
+                <p>Defense in depth using protected configuration, access control, misuse-case thinking, and secure communication.</p>
+            </div>
+            <div class="metric-card">
+                <div class="icon">🔄</div>
+                <h4>Resilience</h4>
+                <!-- ⚠️ EDIT: Your project's resilience strategy -->
+                <p>Continuity of critical service through recognition, resistance, local fallback, recovery planning, and human intervention.</p>
+            </div>
+        </div>
+
+        <h3>🏗 Architecture & Engineering</h3>
+        <div class="grid">
+            <div class="card">
+                <h4>🔄 Software Reuse</h4>
+                <!-- ⚠️ EDIT: Describe reused components -->
+                <p>Reusable infrastructure includes authentication, audit logging, configuration storage, communication middleware, dashboard support, and reporting utilities. Safety-critical control logic remains under stricter validation.</p>
+            </div>
+            <div class="card">
+                <h4>🌐 Distributed Architecture</h4>
+                <!-- ⚠️ EDIT: Describe distributed patterns (Chapter 17) -->
+                <p>Hybrid distributed architecture: local building controllers provide fast emergency response, while centralized services handle monitoring, reporting, records, and coordination through middleware.</p>
+            </div>
+            <div class="card">
+                <h4>🧩 Component-Based</h4>
+                <!-- ⚠️ EDIT: Describe component composition (Chapter 16) -->
+                <p>Component-based composition separates sensing, event evaluation, alarm control, lighting control, battery monitoring, configuration, dashboard, and audit logging behind clear interfaces.</p>
+            </div>
+            <div class="card">
+                <h4>🔗 Systems of Systems</h4>
+                <!-- ⚠️ EDIT: Describe SoS integration (Chapter 20) -->
+                <p>The system integrates local controllers, operator dashboards, configuration services, and persistent records into one coordinated environment while preserving local control during urgent events.</p>
+            </div>
+            <div class="card">
+                <h4>✅ Code Coverage</h4>
+                <!-- ⚠️ EDIT: Describe testing coverage -->
+                <p>Validation focuses on V&V evidence such as fault analysis, interface validation, misuse-case review, degraded-mode checks, failover reasoning, and safe-behavior verification for critical scenarios.</p>
+            </div>
+            <div class="card">
+                <h4>🛡 Hazard Analysis</h4>
+                <!-- ⚠️ EDIT: Describe fault tree / hazards -->
+                <p>Primary hazards include alarm or emergency-light failure during evacuation, unsafe threshold changes, degraded battery readiness, and service disruption under fault or attack conditions.</p>
+            </div>
+        </div>
+
+        <h3>📋 Project Evidence</h3>
+        <ul>
+            <li><strong>Risk Metric:</strong> POFOD as the primary reliability metric, supported by availability readiness thinking.</li>
+            <li><strong>Architecture Pattern:</strong> Hybrid distributed + component-based + multi-tier architecture with local redundancy and middleware coordination.</li>
+            <li><strong>Safety Standard:</strong> ALARP-based safety reasoning with explicit hazard, accident, and damage analysis.</li>
+            <li><strong>V&amp;V Evidence:</strong> Threat analysis, fault-tree reasoning, resilience checks, interface validation, and architecture-level verification thinking.</li>
+        </ul>
+
+        <div style="margin-top: 30px;">
+            <!-- ⚠️ EDIT: Add your actual project links -->
+            <a href="#" class="btn">📄 View Full Documentation →</a>
+            <a href="#" class="btn accent">💻 GitHub Repository →</a>
+            <a href="#" class="btn success">▶️ Prototype Demo →</a>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SECTION 04: H-STACK REFLECTION -->
+    <!-- ============================================ -->
+    <section id="reflection">
+        <h2>🧠 H-Stack Reflection</h2>
+        
+        <p><em>This section demonstrates your growth mindset and engineering maturity. Be authentic and specific.</em></p>
+
+        <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin-bottom: 30px;">
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 2em;">📈</div>
+                <h4>Market Mindset</h4>
+                <p style="font-size: 0.9em;">Delivery quality · Documentation · Iteration</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 2em;">🔍</div>
+                <h4>Evidence-First</h4>
+                <p style="font-size: 0.9em;">From "I know" → "I can prove"</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 2em;">📢</div>
+                <h4>Communication</h4>
+                <p style="font-size: 0.9em;">Clarity expected in industry</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 2em;">⚡</div>
+                <h4>Consistency</h4>
+                <p style="font-size: 0.9em;">Discipline · Commitment to rhythm</p>
+            </div>
+        </div>
+
+        <div class="reflection-card">
+            <h4>❓ What changed in how I think?</h4>
+            <blockquote>
+                <!-- ⚠️ EDIT: Write your authentic reflection -->
+                <p>Before this portfolio, I often treated software engineering as a collection of topics. Now I understand it as a discipline of justified decisions. Good engineering means I can explain why a design should be trusted, what can go wrong, and what evidence supports the claim.</p>
+            </blockquote>
+        </div>
+
+        <div class="reflection-card">
+            <h4>📈 My biggest V1 → V2 improvement</h4>
+            <blockquote>
+                <!-- ⚠️ EDIT: Describe specific feedback and improvement -->
+                <p>My biggest improvement was moving from isolated definitions to connected system reasoning. Instead of describing reliability, safety, security, and resilience separately, I learned to show how one design choice affects several attributes at the same time.</p>
+            </blockquote>
+        </div>
+
+        <div class="reflection-card">
+            <h4>⚖️ Safety vs Reliability — My understanding</h4>
+            <blockquote>
+                <!-- ⚠️ EDIT: Show technical understanding -->
+                <p>A system can be reliable according to specification and still be unsafe in practice. Reliability asks whether the system behaves correctly, while safety asks whether it can cause harm. That distinction became much clearer when I worked on hazard analysis, ALARP thinking, and fault-tree reasoning.</p>
+            </blockquote>
+        </div>
+
+        <div class="reflection-card">
+            <h4>💼 What I will carry into my career</h4>
+            <blockquote>
+                <!-- ⚠️ EDIT: Write your career insight -->
+                <p>What I will carry into my career is the evidence-first mindset. Whether the topic is safety, security, resilience, reuse, or architecture, the burden of proof is on the engineer. I want my future work to be traceable, reviewable, and professionally defensible.</p>
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SECTION 05: CONTACT -->
+    <!-- ============================================ -->
+    <section id="contact">
+        <h2>🤝 Let's Connect</h2>
+        
+        <p>Build Your Network. Build Your Future.</p>
+
+        <div class="privacy-notice">
+            <strong>🔒 Privacy Reminder:</strong> Use professional contact methods only. Do not share personal phone numbers or home addresses.
+        </div>
+
+        <div class="contact-grid">
+            <!-- ⚠️ EDIT: Add your actual links -->
+            <a href="https://www.linkedin.com/in/basil-bawazir-694705218" class="contact-btn linkedin" target="_blank">
+                💼 LinkedIn
+            </a>
+            <a href="mailto:bbawzeer@stu.kau.edu.sa
+" class="contact-btn email">
+                ✉️ Email
+            </a>
+            <a href="https://github.com/YOUR-USERNAME" class="contact-btn github" target="_blank">
+                💻 GitHub
+            </a>
+            <a href="#" class="contact-btn cv">
+                📄 Download CV
+            </a>
+        </div>
+
+        <div style="text-align: center; margin-top: 30px;">
+            <a href="#" class="btn">View Full LinkedIn Profile →</a>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- FOOTER -->
+    <!-- ============================================ -->
+    <footer>
+        <div class="himma-badge">HIMMA | BUILD YOUR PROOF</div>
+        
+        <!-- ⚠️ EDIT: Update with your name and date -->
+        <p>© 2025 — Basil Bawazir · CPIT-455 Portfolio</p>
+        <p>Faculty of Computing and Information Technology</p>
+        <p>Last Updated: April 2026 — Version 2.0</p>
+        
+        <div style="margin-top: 20px; font-size: 0.85em; color: #94a3b8;">
+            <p>📚 Textbook: Ian Sommerville, "Software Engineering", 10th Edition (2015)</p>
+            <p>🏛 Department of Information Technology · Fall 2024</p>
+        </div>
+    </footer>
+
+    <!-- ============================================ -->
+    <!-- STUDENT INSTRUCTIONS (Hidden in browser) -->
+    <!-- ============================================ -->
+    <!-- 
+    ╔════════════════════════════════════════════════════════════════╗
+    ║                    STUDENT CHECKLIST                           ║
+    ╠════════════════════════════════════════════════════════════════╣
+    ║  ✅ Replace ALL [placeholder] text with your information       ║
+    ║  ✅ Add your photo (200x200px) in the same folder              ║
+    ║  ✅ Update all links (LinkedIn, GitHub, Project)               ║
+    ║  ✅ Remove the ESAAF example and add YOUR project              ║
+    ║  ✅ Fill in ALL weekly evidence sections                       ║
+    ║  ✅ Write authentic reflections (not copied examples)          ║
+    ║  ✅ Keep instructor-only sections HIDDEN (display: none)       ║
+    ║  ✅ Test all links before submission                           ║
+    ║  ✅ Save as: Portfolio_YourName.html                           ║
+    ║  ✅ Submit by the deadline                                     ║
+    ╚════════════════════════════════════════════════════════════════╝
+    -->
+
+</body>
+</html>
