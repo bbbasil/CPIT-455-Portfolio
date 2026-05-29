@@ -536,7 +536,6 @@
     <!-- HEADER SECTION -->
     <!-- ============================================ -->
     <header>
-        <!-- ⚠️ EDIT: Replace with your full name -->
         <h1>Portfolio | Basil Bawazir</h1>
         
         <p class="subtitle">CPIT-455 Software Engineering II · HIMMA Curriculum</p>
@@ -560,10 +559,11 @@
         
         <div class="grid">
             <div>
-                <!-- ⚠️ EDIT: Write your personal bio here -->
                 <p>I am a Computer Science student at <strong>King Abdulaziz University</strong>, currently enrolled in <strong>CPIT-455 Software Engineering II</strong> under the HIMMA curriculum — a program that moves beyond passive content toward active proof.</p>
                 
                 <p>My goal is to become not just a programmer, but an engineer who understands dependability, safety, reliability, and the human responsibility that comes with building systems others trust.</p>
+                
+                <p>Through our Team 5 group project, <strong>ClassResolve</strong>, I contributed to designing a high-dependability academic incident triage system that replaces informal WhatsApp reporting with engineered SLAs, automated safety routing, and formal traceability — proving that dependability attributes must be designed in, not hoped for.</p>
                 
                 <p>This portfolio represents every week of effort — small proofs that compound into professional-grade evidence of real engineering thinking.</p>
                 
@@ -576,7 +576,6 @@
 
                 <h3>🎓 Academic Information</h3>
                 <ul>
-                    <!-- ⚠️ EDIT: Fill in your academic details -->
                     <li><strong>University:</strong> King Abdulaziz University</li>
                     <li><strong>Major:</strong> Information Technology</li>
                     <li><strong>Year:</strong> 2026 — Semester 2</li>
@@ -586,16 +585,11 @@
             </div>
 
             <div class="photo-section">
-                <!-- ⚠️ EDIT: Replace src with your photo file path (e.g., "photo.jpg") -->
-                <!-- ⚠️ IMPORTANT: Place your photo in the same folder as this HTML file -->
                 <div class="photo-placeholder">
                     <img src="Basil.JPEG" alt="Student Photo">
                 </div>
-                <!-- Uncomment below and add your photo path -->
-                
                 
                 <h3>🛠 Technical Skills</h3>
-                <!-- ⚠️ EDIT: List your actual skills -->
                 <div>
                     <span class="badge">IT support and operations</span>
                     <span class="badge">Troubleshooting end‑user issues</span>
@@ -633,11 +627,9 @@
             
             <div class="evidence-box">
                 <h4>My Evidence (V2):</h4>
-                <!-- ⚠️ EDIT: Describe your specific evidence for this week -->
                 <p>I created my CPIT-455 portfolio folder structure and prepared my first evidence using my project, Smart Building Safety & Emergency Lighting System at KAU. In this task, I explained that software engineering should be proven through evidence, not only remembered for grades. My reflection showed that I am shifting from passive study to evidence-first learning, and I prepared a question for next week about how dependability attributes differ inside one system.</p>
             </div>
 
-            <!-- ⚠️ DO NOT EDIT: Instructor grading section (keep hidden) -->
             <div class="instructor-only">
                 <strong>📝 Instructor Score:</strong> [Leave Blank — For Instructor Use Only]
                 <br><strong>Feedback:</strong> _________________________________
@@ -652,7 +644,6 @@
             
             <div class="evidence-box">
                 <h4>My Evidence (V2):</h4>
-                <!-- ⚠️ EDIT: Describe your specific evidence -->
                 <p>I analyzed my Smart Building Safety & Emergency Lighting System at KAU as a dependable socio-technical system. In this task, I identified the key dependability attributes of availability, reliability, safety, security, and resilience. I also examined hardware, software, and operational failure sources, then proposed a strategy based on prevention, verification and validation, and fault tolerance to increase user trust in the system.</p>
             </div>
 
@@ -669,7 +660,6 @@
             
             <div class="evidence-box">
                 <h4>My Evidence (V2):</h4>
-                <!-- ⚠️ EDIT: Describe your specific evidence -->
                 <p>"I analyzed my Smart Building Safety & Emergency Lighting System at KAU from a reliability engineering perspective. I explained that reliability is different from availability because the system must not only be operational, but must also perform correctly when an emergency occurs. Since the system is safety-critical and used on intermittent demand, I selected POFOD as the most suitable metric. I also described the fault-error-failure chain and proposed redundancy with battery backup, input validation, exception handling, and timeouts as practical strategies to improve trust and reduce failure risk.</p>
             
             <img src="reliability-fault-error-failure.png"
@@ -690,7 +680,6 @@
             
             <div class="evidence-box">
                 <h4>My Evidence (V2):</h4>
-                <!-- ⚠️ EDIT: Describe your specific evidence -->
                 <p>I evaluated the safety of my Smart Building Safety & Emergency Lighting System at KAU by separating safety from reliability, identifying the hazard–accident–damage chain, applying ALARP thinking, and writing safety requirements in shall-not form. I also built a fault tree for unsafe evacuation support failure and explained how design, monitoring, and evidence should prevent silent harm in a critical system.</p>
             <img src="fault-tree.png"
      alt="Fault Tree Analysis Diagram"
@@ -711,8 +700,7 @@
             
             <div class="evidence-box">
                 <h4>My Evidence (V2):</h4>
-                <!-- ⚠️ EDIT: Describe your group contribution -->
-                <p>I developed a combined security, resilience, and reuse perspective for my project. I used the CIA triad, misuse cases, defense in depth, and a security assurance argument to protect controllers, logs, and configuration. I then expanded the design toward resilience using recognition and resistance strategies, Swiss Cheese defensive layers, and human-in-the-loop intervention. Finally, I defined a reuse strategy that aggressively reuses infrastructure and frameworks while keeping safety-critical control logic under strict validation to avoid context-mismatch risk.</p>
+                <p>As part of Team 5's ClassResolve project, I contributed to security design using Microsoft Entra ID for RBAC enforcement and API Gateway validation. I worked on the asynchronous processing strategy to ensure resilience: synchronous ACID writes for critical metadata, async queues for S3 uploads and Twilio alerts. I also contributed to the Fault Tree Analysis identifying three paths to catastrophic lab flooding (detection, logic, human bottleneck) and helped design the ALARP-based "Keyword Safety Net" to eliminate human dependency for life-safety incidents.</p>
             </div>
 
             <div class="instructor-only">
@@ -728,8 +716,7 @@
             
             <div class="evidence-box">
                 <h4>My Evidence (V2):</h4>
-                <!-- ⚠️ EDIT: Describe your architecture work -->
-                <p>I designed the system as a hybrid distributed architecture that combines local building controllers with centralized monitoring and records. I also broke the system into reusable components such as sensing, event evaluation, alarm control, lighting control, battery monitoring, configuration, and logging. My architecture work explained interfaces, middleware, failover, security-in-transit, and why component-based composition improves maintainability and future growth.</p>
+                <p>I worked on ClassResolve's tiered microservices architecture, focusing on structural decoupling between the UI Layer and Data Tier. My contribution included designing the "fast-path" for binary image retrieval (direct S3 access bypassing API Gateway) versus the metadata path (PostgreSQL through API Gateway with RBAC). I helped decompose the system into independent components: Triage Engine, Photo Upload, Spatial Grouping (Room ID clustering), SLA Timer, Alert Dispatcher, and Admin Dashboard with clear interface contracts.</p>
             <img src="distributed-component-architecture.png"
      alt="Distributed Component Architecture Diagram"
      style="max-width:100%; margin-top:15px;">
@@ -748,7 +735,6 @@
             
             <div class="evidence-box">
                 <h4>My Evidence (V2):</h4>
-                <!-- ⚠️ EDIT: Describe your testing work -->
                 <p>I connected my architectural decisions into a larger maintainability strategy using multi-tier separation, middleware, and localized control. I explained how the Presentation, Application, and Data tiers should interact, how middleware bridges distributed services, and how one-tier failure should trigger degraded-but-safe behavior instead of silent collapse. This evidence showed how architecture isolation supports validation, controlled recovery, and future evolution toward service-based systems.</p>
             <img src="multi-tier-architecture.png"
      alt="Multi-Tier Architecture Diagram"
@@ -770,7 +756,6 @@
             
             <div class="evidence-box">
                 <h4>My Evidence:</h4>
-                <!-- ⚠️ EDIT: Final reflection -->
                 <p>The most important thing I learned is that software engineering is not only about making systems work; it is about making claims that can be justified with evidence. Across dependability, reliability, safety, security, resilience, reuse, component-based design, distributed architecture, and multi-tier thinking, I learned to connect engineering decisions to risk, trust, and maintainability. My final proof is not one file — it is the complete chain of weekly evidence.</p>
             </div>
 
@@ -787,20 +772,12 @@
     <section id="project">
         <h2>🚀 The Capstone Project</h2>
 
-        <div class="warning-box">
-            <strong>⚠️ IMPORTANT WARNING:</strong>
-            The project example below (ESAAF - Emergency Response System) is a SAMPLE ONLY. 
-            You MUST replace ALL content with your actual group project details. 
-            Do not submit this example as your own work.
-        </div>
-
-        <!-- ⚠️ EDIT: Replace with your actual project information -->
         <div style="background: #f0f9ff; border: 2px solid #0ea5e9; padding: 25px; border-radius: 8px; margin: 20px 0;">
-            <h3 style="margin-top: 0; color: #0369a1;">Smart Building Safety & Emergency Lighting System at KAU</h3>
-            <p><strong>Domain:</strong> Safety-Critical Smart Building / Emergency Response Support</p>
-            <p><strong>Team Size:</strong> 1 Portfolio Case Study</p>
+            <h3 style="margin-top: 0; color: #0369a1;">ClassResolve: A High-Dependability Academic Incident Triage System</h3>
+            <p><strong>Domain:</strong> IT Service Management (ITSM)</p>
+            <p><strong>Team:</strong> Team 5</p>
             
-            <p>The system supports students, staff, visitors, and facility teams during emergency conditions such as fire, smoke, or power failure. It combines sensing, alarm activation, emergency lighting, control logic, monitoring, configuration, and records. Dependability matters because the system must be trusted at the exact moment of need, and every design choice should be justified using evidence about availability, reliability, safety, security, resilience, reuse, architecture, and failure handling.</p>
+            <p>ClassResolve replaces unstructured WhatsApp-based facility fault reporting with an automated, photo-enabled triage engine with engineered SLAs. The current informal system leads to 0% traceability and high MTTR (Mean Time to Repair), with critical hazards like flooding or electrical faults sitting unread for hours. Our solution provides structured triage, automated priority routing for life-safety incidents (water/fire/spark keywords), and formal tracking to ensure severity determines response speed — not human availability.</p>
         </div>
 
         <h3>📊 Dependability Metrics</h3>
@@ -808,32 +785,27 @@
             <div class="metric-card">
                 <div class="icon">⏱</div>
                 <h4>Availability</h4>
-                <!-- ⚠️ EDIT: Your project's availability requirements -->
-                <p>Continuous readiness of alarms and emergency lighting, supported by backup power and degraded-mode operation.</p>
+                <p>99.9% uptime during university operational hours (07:30–21:00) with tiered microservices architecture.</p>
             </div>
             <div class="metric-card">
                 <div class="icon">🛡</div>
                 <h4>Reliability</h4>
-                <!-- ⚠️ EDIT: Your project's reliability metrics -->
-                <p>Primary metric: POFOD, because the system is safety-critical and used mainly on intermittent emergency demand.</p>
+                <p>POFOD < 10⁻³; PostgreSQL ACID transactions guarantee ticket persistence even under failure conditions.</p>
             </div>
             <div class="metric-card">
                 <div class="icon">⚕</div>
                 <h4>Safety</h4>
-                <!-- ⚠️ EDIT: Your project's safety analysis -->
-                <p>Hazard analysis, fault tree reasoning, and ALARP-based risk reduction for unsafe evacuation scenarios.</p>
+                <p>ALARP-based "Keyword Safety Net" — water/fire/spark keywords trigger automated Priority-1 routing, bypassing human bottleneck.</p>
             </div>
             <div class="metric-card">
                 <div class="icon">🔒</div>
                 <h4>Security</h4>
-                <!-- ⚠️ EDIT: Your project's security measures -->
-                <p>Defense in depth using protected configuration, access control, misuse-case thinking, and secure communication.</p>
+                <p>Strict RBAC via Microsoft Entra ID for maintenance spending approval; defense-in-depth with API Gateway validation.</p>
             </div>
             <div class="metric-card">
                 <div class="icon">🔄</div>
                 <h4>Resilience</h4>
-                <!-- ⚠️ EDIT: Your project's resilience strategy -->
-                <p>Continuity of critical service through recognition, resistance, local fallback, recovery planning, and human intervention.</p>
+                <p>Graceful degradation: Text-only failover if S3 image store is offline; asynchronous queues prevent blocking.</p>
             </div>
         </div>
 
@@ -841,46 +813,42 @@
         <div class="grid">
             <div class="card">
                 <h4>🔄 Software Reuse</h4>
-                <!-- ⚠️ EDIT: Describe reused components -->
-                <p>Reusable infrastructure includes authentication, audit logging, configuration storage, communication middleware, dashboard support, and reporting utilities. Safety-critical control logic remains under stricter validation.</p>
+                <p>Enterprise components: Microsoft Entra ID (SSO authentication), Amazon S3 (high-durability blob storage), PostgreSQL (ACID metadata DB), Twilio API (WhatsApp dispatch). Reuse reduces attack surface and leverages battle-tested reliability.</p>
             </div>
             <div class="card">
                 <h4>🌐 Distributed Architecture</h4>
-                <!-- ⚠️ EDIT: Describe distributed patterns (Chapter 17) -->
-                <p>Hybrid distributed architecture: local building controllers provide fast emergency response, while centralized services handle monitoring, reporting, records, and coordination through middleware.</p>
+                <p>Tiered Microservices (Client-Server) architecture: UI Layer decoupled from Data Tier. Binary image data follows "fast-path" (direct S3), metadata routes through API Gateway with RBAC enforcement.</p>
             </div>
             <div class="card">
                 <h4>🧩 Component-Based</h4>
-                <!-- ⚠️ EDIT: Describe component composition (Chapter 16) -->
-                <p>Component-based composition separates sensing, event evaluation, alarm control, lighting control, battery monitoring, configuration, dashboard, and audit logging behind clear interfaces.</p>
+                <p>Independent components: Triage Engine (NLP + priority scoring), Photo Upload (S3 integration), Spatial Grouping (Room ID clustering), SLA Timer, Alert Dispatcher (Twilio), Admin Dashboard — each with defined interfaces.</p>
             </div>
             <div class="card">
                 <h4>🔗 Systems of Systems</h4>
-                <!-- ⚠️ EDIT: Describe SoS integration (Chapter 20) -->
-                <p>The system integrates local controllers, operator dashboards, configuration services, and persistent records into one coordinated environment while preserving local control during urgent events.</p>
+                <p>Integration of campus facility management workflows, emergency response protocols, contractor coordination, and university ITSM policies into one dependable triage ecosystem.</p>
             </div>
             <div class="card">
-                <h4>✅ Code Coverage</h4>
-                <!-- ⚠️ EDIT: Describe testing coverage -->
-                <p>Validation focuses on V&V evidence such as fault analysis, interface validation, misuse-case review, degraded-mode checks, failover reasoning, and safe-behavior verification for critical scenarios.</p>
+                <h4>✅ Asynchronous Processing</h4>
+                <p>Asynchronous processing strategy: Synchronous ACID writes for critical metadata (ticket ID, Room ID), asynchronous queues for binary uploads (S3) and alerts (Twilio) to maintain triage responsiveness under load.</p>
             </div>
             <div class="card">
                 <h4>🛡 Hazard Analysis</h4>
-                <!-- ⚠️ EDIT: Describe fault tree / hazards -->
-                <p>Primary hazards include alarm or emergency-light failure during evacuation, unsafe threshold changes, degraded battery readiness, and service disruption under fault or attack conditions.</p>
+                <p>Fault Tree Analysis: Top event = Catastrophic lab flooding. Three failure paths: (1) Detection failure (no IoT/human), (2) NLP logic skip, (3) Human admin bottleneck. ALARP fix: Keyword Safety Net for automatic escalation.</p>
             </div>
         </div>
 
         <h3>📋 Project Evidence</h3>
         <ul>
-            <li><strong>Risk Metric:</strong> POFOD as the primary reliability metric, supported by availability readiness thinking.</li>
-            <li><strong>Architecture Pattern:</strong> Hybrid distributed + component-based + multi-tier architecture with local redundancy and middleware coordination.</li>
-            <li><strong>Safety Standard:</strong> ALARP-based safety reasoning with explicit hazard, accident, and damage analysis.</li>
-            <li><strong>V&amp;V Evidence:</strong> Threat analysis, fault-tree reasoning, resilience checks, interface validation, and architecture-level verification thinking.</li>
+            <li><strong>Problem:</strong> Unstructured WhatsApp reporting → 0% traceability, high MTTR, safety risk</li>
+            <li><strong>Solution:</strong> Photo-enabled automated triage with engineered SLAs and spatial grouping (Room ID)</li>
+            <li><strong>Reliability:</strong> POFOD < 10⁻³ via PostgreSQL ACID transactions</li>
+            <li><strong>Safety:</strong> ALARP-driven "Keyword Safety Net" bypasses human approval for water/fire/spark incidents</li>
+            <li><strong>Architecture:</strong> Tiered Microservices with sync metadata path + async binary/alert paths</li>
+            <li><strong>Reuse:</strong> Enterprise components (Entra ID, S3, PostgreSQL, Twilio) mapped to dependability attributes</li>
+            <li><strong>Fault Tree:</strong> Identified catastrophic flooding scenario; engineered automated Priority-1 routing fix</li>
         </ul>
 
         <div style="margin-top: 30px;">
-            <!-- ⚠️ EDIT: Add your actual project links -->
             <a href="#" class="btn">📄 View Full Documentation →</a>
             <a href="#" class="btn accent">💻 GitHub Repository →</a>
             <a href="#" class="btn success">▶️ Prototype Demo →</a>
@@ -921,15 +889,13 @@
         <div class="reflection-card">
             <h4>❓ What changed in how I think?</h4>
             <blockquote>
-                <!-- ⚠️ EDIT: Write your authentic reflection -->
-                <p>Before this portfolio, I often treated software engineering as a collection of topics. Now I understand it as a discipline of justified decisions. Good engineering means I can explain why a design should be trusted, what can go wrong, and what evidence supports the claim.</p>
+                <p>Working on ClassResolve fundamentally changed how I think about safety and dependability. Analyzing the fault tree for catastrophic lab flooding made me realize that informal WhatsApp reporting isn't just inefficient — it's a hidden safety hazard. The ALARP principle taught me that "hoping someone sees the message" is not engineering; the Keyword Safety Net showed me how to design systems that mathematically reduce human error in life-critical decisions.</p>
             </blockquote>
         </div>
 
         <div class="reflection-card">
             <h4>📈 My biggest V1 → V2 improvement</h4>
             <blockquote>
-                <!-- ⚠️ EDIT: Describe specific feedback and improvement -->
                 <p>My biggest improvement was moving from isolated definitions to connected system reasoning. Instead of describing reliability, safety, security, and resilience separately, I learned to show how one design choice affects several attributes at the same time.</p>
             </blockquote>
         </div>
@@ -937,7 +903,6 @@
         <div class="reflection-card">
             <h4>⚖️ Safety vs Reliability — My understanding</h4>
             <blockquote>
-                <!-- ⚠️ EDIT: Show technical understanding -->
                 <p>A system can be reliable according to specification and still be unsafe in practice. Reliability asks whether the system behaves correctly, while safety asks whether it can cause harm. That distinction became much clearer when I worked on hazard analysis, ALARP thinking, and fault-tree reasoning.</p>
             </blockquote>
         </div>
@@ -945,7 +910,6 @@
         <div class="reflection-card">
             <h4>💼 What I will carry into my career</h4>
             <blockquote>
-                <!-- ⚠️ EDIT: Write your career insight -->
                 <p>What I will carry into my career is the evidence-first mindset. Whether the topic is safety, security, resilience, reuse, or architecture, the burden of proof is on the engineer. I want my future work to be traceable, reviewable, and professionally defensible.</p>
             </blockquote>
         </div>
@@ -964,15 +928,13 @@
         </div>
 
         <div class="contact-grid">
-            <!-- ⚠️ EDIT: Add your actual links -->
             <a href="https://www.linkedin.com/in/basil-bawazir-694705218" class="contact-btn linkedin" target="_blank">
                 💼 LinkedIn
             </a>
-            <a href="mailto:bbawzeer@stu.kau.edu.sa
-" class="contact-btn email">
+            <a href="mailto:bbawzeer@stu.kau.edu.sa" class="contact-btn email">
                 ✉️ Email
             </a>
-            <a href="https://github.com/YOUR-USERNAME" class="contact-btn github" target="_blank">
+            <a href="https://github.com/bbbasil/CPIT-455-Portfolio" class="contact-btn github" target="_blank">
                 💻 GitHub
             </a>
             <a href="#" class="contact-btn cv">
@@ -991,7 +953,6 @@
     <footer>
         <div class="himma-badge">HIMMA | BUILD YOUR PROOF</div>
         
-        <!-- ⚠️ EDIT: Update with your name and date -->
         <p>© 2025 — Basil Bawazir · CPIT-455 Portfolio</p>
         <p>Faculty of Computing and Information Technology</p>
         <p>Last Updated: April 2026 — Version 2.0</p>
@@ -1001,26 +962,6 @@
             <p>🏛 Department of Information Technology · Fall 2024</p>
         </div>
     </footer>
-
-    <!-- ============================================ -->
-    <!-- STUDENT INSTRUCTIONS (Hidden in browser) -->
-    <!-- ============================================ -->
-    <!-- 
-    ╔════════════════════════════════════════════════════════════════╗
-    ║                    STUDENT CHECKLIST                           ║
-    ╠════════════════════════════════════════════════════════════════╣
-    ║  ✅ Replace ALL [placeholder] text with your information       ║
-    ║  ✅ Add your photo (200x200px) in the same folder              ║
-    ║  ✅ Update all links (LinkedIn, GitHub, Project)               ║
-    ║  ✅ Remove the ESAAF example and add YOUR project              ║
-    ║  ✅ Fill in ALL weekly evidence sections                       ║
-    ║  ✅ Write authentic reflections (not copied examples)          ║
-    ║  ✅ Keep instructor-only sections HIDDEN (display: none)       ║
-    ║  ✅ Test all links before submission                           ║
-    ║  ✅ Save as: Portfolio_YourName.html                           ║
-    ║  ✅ Submit by the deadline                                     ║
-    ╚════════════════════════════════════════════════════════════════╝
-    -->
 
 </body>
 </html>
